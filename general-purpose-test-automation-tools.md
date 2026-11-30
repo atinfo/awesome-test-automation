@@ -79,6 +79,7 @@ Also:
 ## Test management
 
 * [Testomat.io](https://testomat.io/) - test management and reporting system for javascript automated tests
+* [Testrium](https://github.com/testrium/testrium) - Open-source, self-hosted test case management tool and TestRail alternative, with a REST API that automated tests can use to fetch test data per environment.
 
 # Resources
 Where to discover new libraries, information, tools, etc.
