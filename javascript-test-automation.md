@@ -191,6 +191,7 @@ No dependencies, works with any unit testing framework.
 * [Atom](https://atom.io) - Full-featured, right out of the box text editor that's modern, approachable, yet hackable to the core from Github
 
 ## Useful libs
+* [card-test-numbers](https://github.com/snoop2015m/card-test-numbers) - Official payment gateway test card numbers grouped by outcome, for data-driven checkout tests.
 * [faker](https://www.npmjs.com/package/faker) - generate massive amounts of fake data in the browser and node.js
 * [interfake](https://github.com/basicallydan/interfake) -  Fake APIs for prototypes & automated tests.
 * [node-replay](https://github.com/assaf/node-replay) -  When API testing slows you down: record and replay HTTP responses like a boss 
