@@ -245,6 +245,7 @@ Also:
 * [taurus](http://gettaurus.org) - Automation-friendly framework for Continuous Testing
 * [molotov](https://github.com/loads/molotov) - Simple Python 3.5+ tool to write load tests.
 * [Awesome pytest speedup](https://github.com/zupo/awesome-pytest-speedup) - A checklist of best practices to speed up your pytest suite.
+* [loadsim](https://github.com/Rentong1979Beijing/loadsim) - Zero-dependency load simulator for Linux servers; drives compute, memory, IO and network load and produces a DOCX performance report.
 
 ## Security checking
 
