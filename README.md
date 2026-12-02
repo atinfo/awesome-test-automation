@@ -14,7 +14,6 @@ A curated list of awesome test automation frameworks, tools, libraries, and soft
 * [test automation and software testing as services](https://github.com/atinfo/awesome-test-automation/blob/master/automation-and-testing-as-service.md) 
 * [mobile, tablet and tv test automation](https://github.com/atinfo/awesome-test-automation/blob/master/mobile-test-automation.md)
 * [general purpose test automation tools](https://github.com/atinfo/awesome-test-automation/blob/master/general-purpose-test-automation-tools.md)
-* [playwright-qa-skeleton](https://github.com/IgorKoryapin/playwright-qa-skeleton) - Minimal Playwright + TypeScript test skeleton with split UI/API suites, Page Objects and fixtures.
 
 Also we are supporting and looking for contribution for project:
 
