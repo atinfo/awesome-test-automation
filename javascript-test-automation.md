@@ -179,6 +179,7 @@ No dependencies, works with any unit testing framework.
 * [MrDoc](https://mr-doc.github.io/mr-doc/) - A personal source documenter
 * [YUIDocs](http://yui.github.io/yuidoc/) - YUI's JavaScript Documentation engine
 * [ESDoc](https://esdoc.org/) - Configurble documentation generator with good ES6/ES7 support
+* [DemoCI](https://github.com/devansh2396/democi) - Compiles Playwright end-to-end flows in CI into interactive HTML product tours, auto-zoom MP4 walkthroughs, and annotated Markdown guides.
 
 [Contribute to this section](https://github.com/atinfo/awesome-test-automation/blob/master/CONTRIBUTING.md)
 
