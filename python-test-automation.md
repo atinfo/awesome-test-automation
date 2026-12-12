@@ -184,6 +184,7 @@ Also:
 * [uiautomator](https://github.com/xiaocong/uiautomator) - Python wrapper of Android uiautomator test tool, it works on Android 4.1+ simply with Android device attached via adb.
 * [ATX](https://github.com/NetEaseGame/ATX) - Smart phone automation tool. Support iOS, Android, WebApp and game.
 * [Airtest](https://github.com/AirtestProject/Airtest) - Airtest is a cross-platform automated testing framework focusing mainly on games, but can also be used for native apps.
+* [uiautomator2-manina](https://github.com/Manina-AI/uiautomator2-manina) - Plugin for uiautomator2 that finds and taps Android elements from a plain-language description using a vision model.
 
 ## Windows UI test automation
 
