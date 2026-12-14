@@ -189,6 +189,7 @@ Also:
 * [cucumber-reporting](https://github.com/damianszczepanik/cucumber-reporting) - This is a Java report publisher primarily created to publish cucumber reports on the Jenkins build server. It publishes pretty html reports with charts showing the results of cucumber runs. It has been split out into a standalone package so it can be used for Jenkins and maven command line as well as any other packaging that might be useful. Generated report has no dependency so can be viewed offline.
 * [Cluecumber](https://github.com/trivago/cluecumber) - This is reporting library for the Cucumber JSON format as it is produced by Cucumber and Karate. It provides clear and concise HTML reports and is highly customizable.
 
+* [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Open-source test management and quality engineering platform with multi-framework test import (JUnit, Playwright, Cypress, TestNG, Maestro), flaky test detection, AI-powered failure analysis, release quality gates, and Slack/Teams notifications.
 ## Documentation generation
 
 [Contribute to this section](https://github.com/atinfo/awesome-test-automation/blob/master/CONTRIBUTING.md)
