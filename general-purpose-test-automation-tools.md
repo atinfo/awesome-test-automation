@@ -109,3 +109,4 @@ Also we are supporting and looking for contribution for project:
 
 # [Contributing](https://github.com/atinfo/awesome-test-automation/blob/master/CONTRIBUTING.md)
 Your contributions are always welcome! [Contribute](https://github.com/atinfo/awesome-test-automation/blob/master/CONTRIBUTING.md)
+* [DataSimula](https://datasimula.com/) - Free browser-local WebAssembly synthetic test data, SQL DDL/DuckDB/Parquet, OpenAPI/MSW 2, and JSON Schema pairwise/negative fixture generator.
