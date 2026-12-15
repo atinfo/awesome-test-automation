@@ -18,6 +18,7 @@ A curated list of awesome test automation frameworks, tools, libraries, and soft
 Also we are supporting and looking for contribution for project:
 
 * [practical test automation by examples](https://github.com/atinfo/at.info-knowledge-base)
+* [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 # Notifications
 Press [like](https://github.com/atinfo/awesome-test-automation/stargazers) to support us and [watch](https://github.com/atinfo/awesome-test-automation/subscription) repository to receive updates.
