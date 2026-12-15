@@ -65,6 +65,7 @@ No dependencies, works with any unit testing framework.
 * [JSMockito](http://jsmockito.org/) - JsMockito is a JavaScript stub/mock framework heavily inspired by java's Mockito.
 * [apimocker](https://github.com/gstroup/apimocker) - This is a node.js module to run a simple http server, which can serve up mock service responses. Responses can be JSON or XML to simulate REST or SOAP services.
 * [rewire](https://github.com/jhnns/rewire) - Easy monkey-patching lib for `node.js` unit tests, which allows to inject mocks for other modules or globals like `process`, inspect private variables, override variables within the module.
+* [evalvcr](https://github.com/evalvcr/evalvcr) - Zero-dependency deterministic VCR cassette testing for AI agents, LLM SDKs, `fetch`, and MCP (`stdio` + Streamable HTTP) with pre-disk secret scrubbing.
 
 ## Code analysis
 * [ESLint](http://eslint.org/) - Pluggable JavaScript linting tool. Custom rules can be added to extend the existing functionality.
