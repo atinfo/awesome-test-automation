@@ -151,6 +151,7 @@ No dependencies, works with any unit testing framework.
 
 ## Security checking
 * [npm vulnerability scanner](https://github.com/ellerbrock/travis-vulnerability-scanner) - Vulnerability Scanner for npm Modules with Travis CI and the Node Security Platform CLI Tool.
+* [PermissionProof](https://github.com/uniqueopensource/permissionproof) - Checks authorization contracts against test evidence across the UI, API, and database.
 
 ## Continuous Integration
 * [Strider CD](http://strider-cd.github.io/) - Open Source Continuous Deployment / Continuous Integration platform written in NodeJS.
