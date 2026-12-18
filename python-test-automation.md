@@ -321,6 +321,7 @@ Libraries that may help you to build better test automation.
 * [prettyprinter](https://github.com/tommikaikkonen/prettyprinter) - Syntax-highlighting, declarative and composable pretty printer for Python 3.5+
 * [jsonschema](https://github.com/Julian/jsonschema) - JSON Schema implementation
 for Python. Powerful tool for validating the structure of JSON data.
+* [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python 3.10+ CLI for .NET MidpointRounding.ToEven vs SQL Server ROUND decimal batch tie-out and SHA-256/Ed25519 release manifest verification.
 
 # Resources
 Where to discover new libraries, information, tools, etc.
