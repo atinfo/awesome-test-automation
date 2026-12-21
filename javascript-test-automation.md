@@ -105,6 +105,7 @@ No dependencies, works with any unit testing framework.
 * [BackstopJS](https://github.com/garris/BackstopJS) - BackstopJS automates visual regression testing of your responsive web UI by comparing DOM screenshots over time.
 * [Taiko](https://github.com/getgauge/Taiko) - A Node.js library to test and automate chromium browsers.
 * [QA Wolf](https://github.com/qawolf/qawolf) - A Node.js library to create browser tests 10x faster with Puppeteer and Jest.
+* [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision/tree/main/js) - Open-source (Apache-2.0) visual regression SDK for Playwright, Cypress, WebdriverIO, Puppeteer, TestCafe and Selenium tests: each checked page is compared with the test's baseline by the Delta-QA service, which reports the visible differences. Requires a Delta-QA account (free plan available).
 
 
 ## API automation
