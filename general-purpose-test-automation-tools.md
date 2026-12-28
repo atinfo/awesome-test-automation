@@ -88,6 +88,7 @@ Where to discover new libraries, information, tools, etc.
 * [automated-testing.info](http://automated-testing.info) - Test automation community
 * [atinfo.github.io/at.info-knowledge-base](http://atinfo.github.io/at.info-knowledge-base/)  - Knowledge base for test automation examples on different tools and technologies
 * [Testomat.io](https://testomat.io/) - test management and reporting system for automated tests
+* [SDETdojo](https://sdetdojo.in/tools.html) - Free no-login browser QA tools (SQLite SQL sandbox, JSON diff, JWT decoder, flaky bug hunt, API challenges) and a 90-day SDET interview roadmap.
 
 # Other Awesome Test Automation Lists
 
