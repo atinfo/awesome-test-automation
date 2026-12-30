@@ -166,8 +166,7 @@ No dependencies, works with any unit testing framework.
 * [Allure](http://allure.qatools.ru/) - a universal reporter for any testing framework. Supports [Mocha](https://docs.qameta.io/allure/2.0/#_mocha) and [Jasmine (and Protractor)](https://docs.qameta.io/allure/2.0/#_jasmine)
 * [cucumber-html-reporter](https://www.npmjs.com/package/cucumber-html-reporter) - Provide Cucumber JSON report file created from your framework and this module will create pretty HTML reports. Choose your best suitable HTML theme and dashboard on your CI with available HTML reporter plugins.
 * [Coveralls GitHub Action](https://github.com/gavinhenderson/coveralls-action) - A GitHub Action that will automatically report your latest test results to coveralls
-
-
+* [vpat-2-5-wcag-checklist-kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) - MIT-licensed WCAG 2.1 Level A/AA (50 criteria) JSON/CSV/Markdown audit templates and zero-dependency Node.js honest-conformance validator for VPAT 2.5 Accessibility Conformance Report preparation.
 
 ## Data-Driven Testing
 * [test-each](https://github.com/ehmicky/test-each) - Repeat tests using different inputs.
