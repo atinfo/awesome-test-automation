@@ -114,6 +114,7 @@ No dependencies, works with any unit testing framework.
 * [PactumJS](https://pactumjs.github.io) - REST API Testing Tool for all levels in a Test Pyramid.
 * [Got](https://github.com/sindresorhus/got) - Human-friendly and powerful HTTP request library for Node.js
 * [Axios](https://github.com/axios/axios) - Promise based HTTP client for the browser and node.js
+* [HookGuard](https://github.com/NGrey9/hookguard) - Zero-dependency Node.js webhook signature verifier (7 schemes), static handler security auditor, and loopback chaos testing runner.
 
 ## Mobile test automation
 * [WebdriverIO's Appium implementation](https://github.com/webdriverio/appium-boilerplate/) - nodejs bindings implemeting Appium commands.
