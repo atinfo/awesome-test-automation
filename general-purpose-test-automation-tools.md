@@ -80,6 +80,8 @@ Also:
 
 * [Testomat.io](https://testomat.io/) - test management and reporting system for javascript automated tests
 
+* [BloodClot](https://github.com/z99wE/BloodClot) - Offline native CLI that triages JUnit, Go, Vitest and Playwright test reports into failure groups, baseline diffs and CI policy gates.
+
 # Resources
 Where to discover new libraries, information, tools, etc.
 
